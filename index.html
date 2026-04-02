@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vaiscrypt</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <div class="app-container">
+      <header>
+        <h1>Vaiscrypt</h1>
+        <div class="desc">A pretty bad encryption tool. Made by Vaiskiainen</div>
+      </header>
+
+      <div class="section">
+        <label for="io">Text</label>
+        <textarea id="io" placeholder="Text goes here..."></textarea>
+        <div class="utility-bar">
+          <button class="text-btn" id="clearBtn">Clear</button>
+          <button class="text-btn" id="copyBtn">Copy Result</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <label for="key">Secret Key</label>
+        <div class="key-row">
+          <input id="key" type="text" placeholder="Your secret key..." />
+          <button id="genKey" type="button">Generate</button>
+        </div>
+      </div>
+
+      <div class="button-group">
+        <button id="encrypt" class="btn-main" type="button">Encrypt Data</button>
+        <button id="decrypt" type="button">Decrypt Data</button>
+      </div>
+
+      <div id="status" class="status">Waiting for input</div>
+
+      <footer>
+        DO NOT USE THIS FOR ANYTHING SERIOUS!! This is a toy built in one evening.
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
